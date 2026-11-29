@@ -1,11 +1,10 @@
 # spotify-lyrics-clusters
 Clustering 5000 Spotify songs  into themes with TF-IDF and KMeans (pandas)
 
-## Question
-Without telling the computer any genres or labels, do song lyrics group into recognizable themes (love, parties, holidays, etc.)?
+**Without telling the computer any genres or labels, do song lyrics group into recognizable themes (love, parties, holidays, etc.)?**
 
 ## Data
-- **Spotify Million Song Dataset** (Kaggle), columns: artist, song, link, text.
+- Spotify Million Song Dataset (Kaggle), columns: artist, song, link, text.
 - Random samples of 5,000 songs; no duplicates and empty lyrics.
 
 ## Method
